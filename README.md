@@ -19,7 +19,7 @@ http://127.0.0.1:8787
 如果 macOS 阻止首次运行，可以右键 `start.command`，选择“打开”；也可以在终端执行：
 
 ```bash
-cd a-share-valuation-radar
+cd China_a
 chmod +x start.command
 ./start.command
 ```
@@ -84,7 +84,7 @@ chmod +x start.command
 生产模式：
 
 ```bash
-cd a-share-valuation-radar
+cd China_a
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 npm --prefix frontend install
